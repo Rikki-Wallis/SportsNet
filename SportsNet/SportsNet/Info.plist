@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string></string>
+	<key></key>
+	<string></string>
+	<key>NSLocationUsageDescription</key>
+	<string>We need your location to show listings nearby</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>We need your location to show listings nearby even when the app is in the background</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Sports Net wants to take photos with your camera in order to update your profile picture</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Sports Net wants to access your photo library in order to select profile pictures</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

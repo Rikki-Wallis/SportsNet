@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="mFQ-7U-xNo">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--LogIn-->
+        <scene sceneID="1NN-0Q-l2L">
+            <objects>
+                <viewController storyboardIdentifier="LogInViewController" title="LogIn" id="KOh-Bf-5SM" customClass="LogInViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="N4p-rf-uNT">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="A Networking App for Athletes" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vfK-BD-fBP">
+                                <rect key="frame" x="16" y="158" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="email@domain.com" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2GM-CM-iVj">
+                                <rect key="frame" x="16" y="357" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FAP-QY-m7Y">
+                                <rect key="frame" x="6" y="449" width="157" height="29"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Don't have an account?">
+                                    <fontDescription key="titleFontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="12"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="AvV-6c-9Rk" kind="presentation" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="Vcf-03-yMQ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bu5-CM-ON2">
+                                <rect key="frame" x="16" y="510" width="361" height="41"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Log In">
+                                    <color key="baseBackgroundColor" systemColor="labelColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="pressLogin:" destination="KOh-Bf-5SM" eventType="touchUpInside" id="IpI-ek-Oan"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sports Net" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S8M-qH-m67">
+                                <rect key="frame" x="16" y="126" width="361" height="24"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="8QC-dK-4ay">
+                                <rect key="frame" x="16" y="407" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES" textContentType="password"/>
+                            </textField>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="basketball.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="7gm-h9-otx">
+                                <rect key="frame" x="108" y="211.66666666666666" width="80" height="78.666666666666714"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="BM5-dK-6fW"/>
+                                    <constraint firstAttribute="width" constant="80" id="T6H-1J-G5u"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="tennisball.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="CsM-ge-Apl">
+                                <rect key="frame" x="205" y="211.66666666666666" width="80" height="78.666666666666714"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="0th-uu-Xjr"/>
+                                    <constraint firstAttribute="width" constant="80" id="Ein-YQ-vdw"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="rAE-aQ-fap">
+                                <rect key="frame" x="297" y="208.66666666666663" width="80" height="85.333333333333371"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="fIc-gh-OfG"/>
+                                    <constraint firstAttribute="width" constant="80" id="jEh-rU-WuI"/>
+                                </constraints>
+                                <imageReference key="image" image="volleyball.fill" catalog="system" symbolScale="large"/>
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" scale="large"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enter your email and password to log in" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gIA-JI-piQ">
+                                <rect key="frame" x="16" y="323" width="361" height="18"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="soccerball" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="mvJ-tH-4Rt">
+                                <rect key="frame" x="16" y="211.66666666666666" width="80" height="78.666666666666714"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="80" id="g90-iW-uMk"/>
+                                    <constraint firstAttribute="height" constant="80" id="nHo-xO-JKA"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Tu5-v5-2wo">
+                                <rect key="frame" x="264" y="445" width="113" height="41"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="About Page"/>
+                                <connections>
+                                    <action selector="touchAboutPage:" destination="KOh-Bf-5SM" eventType="touchUpInside" id="EB7-dQ-gdS"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="e6a-Z2-zNm"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vfK-BD-fBP" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="0jv-Jt-4QN"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="8QC-dK-4ay" secondAttribute="trailing" constant="16" id="1sV-Bf-hBX"/>
+                            <constraint firstItem="7gm-h9-otx" firstAttribute="top" secondItem="vfK-BD-fBP" secondAttribute="bottom" constant="32" id="4uu-3z-O8S"/>
+                            <constraint firstItem="gIA-JI-piQ" firstAttribute="top" secondItem="7gm-h9-otx" secondAttribute="bottom" constant="32" id="6fB-JE-pdx"/>
+                            <constraint firstItem="2GM-CM-iVj" firstAttribute="top" secondItem="gIA-JI-piQ" secondAttribute="bottom" constant="16" id="7wu-DW-WMG"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="bu5-CM-ON2" secondAttribute="trailing" constant="16" id="Bsx-ys-IYH"/>
+                            <constraint firstItem="7gm-h9-otx" firstAttribute="leading" secondItem="mvJ-tH-4Rt" secondAttribute="trailing" constant="12" id="I2A-Wy-Ydt"/>
+                            <constraint firstItem="CsM-ge-Apl" firstAttribute="leading" secondItem="7gm-h9-otx" secondAttribute="trailing" constant="17" id="IIM-Rz-Z5e"/>
+                            <constraint firstItem="2GM-CM-iVj" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="NIy-3J-TPu"/>
+                            <constraint firstItem="mvJ-tH-4Rt" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="NPZ-hw-6bQ"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="rAE-aQ-fap" secondAttribute="trailing" constant="16" id="Otr-wH-fJb"/>
+                            <constraint firstItem="bu5-CM-ON2" firstAttribute="top" secondItem="FAP-QY-m7Y" secondAttribute="bottom" constant="32" id="Pz6-a0-VIi"/>
+                            <constraint firstItem="Tu5-v5-2wo" firstAttribute="top" secondItem="8QC-dK-4ay" secondAttribute="bottom" constant="4" id="Rvw-FG-IEO"/>
+                            <constraint firstItem="vfK-BD-fBP" firstAttribute="top" secondItem="S8M-qH-m67" secondAttribute="bottom" constant="8" id="SKm-7n-6J7"/>
+                            <constraint firstItem="8QC-dK-4ay" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="WoH-cC-IlR"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="2GM-CM-iVj" secondAttribute="trailing" constant="16" id="Y0i-3b-18v"/>
+                            <constraint firstItem="gIA-JI-piQ" firstAttribute="top" secondItem="mvJ-tH-4Rt" secondAttribute="bottom" constant="32" id="cU9-ga-pZF"/>
+                            <constraint firstItem="S8M-qH-m67" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="d1Z-Rd-orc"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="Tu5-v5-2wo" secondAttribute="trailing" constant="16" id="dGf-LJ-T5h"/>
+                            <constraint firstItem="FAP-QY-m7Y" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="6" id="ejj-tk-vnw"/>
+                            <constraint firstItem="gIA-JI-piQ" firstAttribute="top" secondItem="rAE-aQ-fap" secondAttribute="bottom" constant="32" id="hRe-aw-mHE"/>
+                            <constraint firstItem="FAP-QY-m7Y" firstAttribute="top" secondItem="8QC-dK-4ay" secondAttribute="bottom" constant="8" id="hYZ-mG-saW"/>
+                            <constraint firstItem="mvJ-tH-4Rt" firstAttribute="top" secondItem="vfK-BD-fBP" secondAttribute="bottom" constant="32" id="iHc-0u-cBg"/>
+                            <constraint firstItem="CsM-ge-Apl" firstAttribute="top" secondItem="vfK-BD-fBP" secondAttribute="bottom" constant="32" id="jdb-gp-WGc"/>
+                            <constraint firstItem="gIA-JI-piQ" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="jiQ-ZW-8CO"/>
+                            <constraint firstItem="bu5-CM-ON2" firstAttribute="leading" secondItem="e6a-Z2-zNm" secondAttribute="leading" constant="16" id="l13-8a-Pbw"/>
+                            <constraint firstItem="S8M-qH-m67" firstAttribute="top" secondItem="e6a-Z2-zNm" secondAttribute="top" constant="8" id="lGz-ok-iOp"/>
+                            <constraint firstItem="gIA-JI-piQ" firstAttribute="top" secondItem="CsM-ge-Apl" secondAttribute="bottom" constant="32" id="lgz-u9-v2x"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="gIA-JI-piQ" secondAttribute="trailing" constant="16" id="o6P-5W-j7Y"/>
+                            <constraint firstItem="rAE-aQ-fap" firstAttribute="top" secondItem="vfK-BD-fBP" secondAttribute="bottom" constant="32" id="qZK-nW-fc9"/>
+                            <constraint firstItem="8QC-dK-4ay" firstAttribute="top" secondItem="2GM-CM-iVj" secondAttribute="bottom" constant="16" id="uXB-a7-pI4"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="vfK-BD-fBP" secondAttribute="trailing" constant="16" id="vkQ-3q-R5S"/>
+                            <constraint firstItem="e6a-Z2-zNm" firstAttribute="trailing" secondItem="S8M-qH-m67" secondAttribute="trailing" constant="16" id="vsn-ke-N7G"/>
+                            <constraint firstItem="rAE-aQ-fap" firstAttribute="leading" secondItem="CsM-ge-Apl" secondAttribute="trailing" constant="12" id="y2g-lB-aUI"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Log In" id="g3x-a3-QSq"/>
+                    <connections>
+                        <outlet property="emailTextField" destination="2GM-CM-iVj" id="0YL-66-TKN"/>
+                        <outlet property="passwordTextField" destination="8QC-dK-4ay" id="6hV-YS-eto"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ffe-2x-juh" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="852.67175572519079" y="-18.30985915492958"/>
+        </scene>
+        <!--Sign Up-->
+        <scene sceneID="Hi0-BB-6J3">
+            <objects>
+                <viewController id="AvV-6c-9Rk" customClass="RegisterViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wD8-kG-6b2">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sports Net" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AcI-wF-oy4">
+                                <rect key="frame" x="16" y="67" width="361" height="24"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="A Networking App for Athletes" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K7c-4i-fP4">
+                                <rect key="frame" x="16" y="99" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="soccerball" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="RO4-gz-zmF">
+                                <rect key="frame" x="16" y="152.66666666666666" width="80" height="78.666666666666686"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="80" id="UAC-6f-M8Q"/>
+                                    <constraint firstAttribute="height" constant="80" id="yuP-WI-IKl"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="basketball.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="8h6-e0-nNS">
+                                <rect key="frame" x="108" y="152.66666666666666" width="80" height="78.666666666666686"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="Icy-gJ-y8g"/>
+                                    <constraint firstAttribute="width" constant="80" id="vG9-wU-gZF"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="tennisball.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="uRF-J7-rE8">
+                                <rect key="frame" x="205" y="152.66666666666666" width="80" height="78.666666666666686"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="Zhw-Qv-LYD"/>
+                                    <constraint firstAttribute="width" constant="80" id="jwB-Cv-Ddh"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="xR9-rl-OsY">
+                                <rect key="frame" x="297" y="149.66666666666663" width="80" height="85.333333333333343"/>
+                                <color key="tintColor" systemColor="labelColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="80" id="Krm-QH-h1g"/>
+                                    <constraint firstAttribute="height" constant="80" id="N3q-xd-iTj"/>
+                                </constraints>
+                                <imageReference key="image" image="volleyball.fill" catalog="system" symbolScale="large"/>
+                                <preferredSymbolConfiguration key="preferredSymbolConfiguration" scale="large"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Set your email and password to sign up" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0vb-MZ-npH">
+                                <rect key="frame" x="16" y="264" width="361" height="18"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="email@domain.com" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="VX0-id-G8S">
+                                <rect key="frame" x="16" y="298" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="I4Y-3U-E4j">
+                                <rect key="frame" x="16" y="348" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LNx-Sd-lVi">
+                                <rect key="frame" x="16" y="745" width="361" height="41"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Sign Up">
+                                    <color key="baseBackgroundColor" systemColor="labelColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="pressSignUp:" destination="AvV-6c-9Rk" eventType="touchUpInside" id="PIi-Zj-pvR"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Create your username and handle" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K5U-C6-q7R">
+                                <rect key="frame" x="16" y="398" width="361" height="18"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter Handle (No caps, No Spaces)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="nvm-kh-zi1">
+                                <rect key="frame" x="16" y="432" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" textContentType="password"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter a Username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="FBt-rm-M3P">
+                                <rect key="frame" x="16" y="482" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="2Zo-xl-Gyv"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="K7c-4i-fP4" firstAttribute="top" secondItem="AcI-wF-oy4" secondAttribute="bottom" constant="8" id="2Eh-fX-aiC"/>
+                            <constraint firstItem="VX0-id-G8S" firstAttribute="top" secondItem="0vb-MZ-npH" secondAttribute="bottom" constant="16" id="33c-Nl-HRP"/>
+                            <constraint firstItem="I4Y-3U-E4j" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="6lu-O2-QLV"/>
+                            <constraint firstItem="nvm-kh-zi1" firstAttribute="top" secondItem="K5U-C6-q7R" secondAttribute="bottom" constant="16" id="6lw-ra-e2i"/>
+                            <constraint firstItem="I4Y-3U-E4j" firstAttribute="top" secondItem="VX0-id-G8S" secondAttribute="bottom" constant="16" id="75y-MD-aMH"/>
+                            <constraint firstItem="xR9-rl-OsY" firstAttribute="leading" secondItem="uRF-J7-rE8" secondAttribute="trailing" constant="12" id="8Xv-my-JPa"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="K7c-4i-fP4" secondAttribute="trailing" constant="16" id="BuS-7t-jxb"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="FBt-rm-M3P" secondAttribute="trailing" constant="16" id="F9d-Sz-BDG"/>
+                            <constraint firstItem="K5U-C6-q7R" firstAttribute="top" secondItem="I4Y-3U-E4j" secondAttribute="bottom" constant="16" id="NMg-Ns-lHO"/>
+                            <constraint firstItem="AcI-wF-oy4" firstAttribute="top" secondItem="2Zo-xl-Gyv" secondAttribute="top" constant="8" id="NVi-By-JkW"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="K5U-C6-q7R" secondAttribute="trailing" constant="16" id="NbF-KB-KEP"/>
+                            <constraint firstItem="FBt-rm-M3P" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="OB4-br-fCJ"/>
+                            <constraint firstItem="0vb-MZ-npH" firstAttribute="top" secondItem="RO4-gz-zmF" secondAttribute="bottom" constant="32" id="QR7-D5-AIa"/>
+                            <constraint firstItem="8h6-e0-nNS" firstAttribute="leading" secondItem="RO4-gz-zmF" secondAttribute="trailing" constant="12" id="QyS-KT-BeN"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="bottom" secondItem="LNx-Sd-lVi" secondAttribute="bottom" constant="32" id="R6H-ZS-Wbm"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="LNx-Sd-lVi" secondAttribute="trailing" constant="16" id="W1z-dA-aod"/>
+                            <constraint firstItem="nvm-kh-zi1" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="ZnH-hZ-rAn"/>
+                            <constraint firstItem="K7c-4i-fP4" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="aIF-xf-3RD"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="I4Y-3U-E4j" secondAttribute="trailing" constant="16" id="ct7-Vy-TBV"/>
+                            <constraint firstItem="xR9-rl-OsY" firstAttribute="top" secondItem="K7c-4i-fP4" secondAttribute="bottom" constant="32" id="fcQ-bo-mml"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="VX0-id-G8S" secondAttribute="trailing" constant="16" id="gnJ-Im-D1S"/>
+                            <constraint firstItem="LNx-Sd-lVi" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="h7r-sr-xDZ"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="AcI-wF-oy4" secondAttribute="trailing" constant="16" id="hMw-Rz-968"/>
+                            <constraint firstItem="RO4-gz-zmF" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="iXU-dD-sJO"/>
+                            <constraint firstItem="K5U-C6-q7R" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="lxu-Fs-pNw"/>
+                            <constraint firstItem="VX0-id-G8S" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="pEq-sr-JXM"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="nvm-kh-zi1" secondAttribute="trailing" constant="16" id="pH9-sz-Gy8"/>
+                            <constraint firstItem="RO4-gz-zmF" firstAttribute="top" secondItem="K7c-4i-fP4" secondAttribute="bottom" constant="32" id="rBx-yL-02w"/>
+                            <constraint firstItem="8h6-e0-nNS" firstAttribute="top" secondItem="K7c-4i-fP4" secondAttribute="bottom" constant="32" id="sTw-em-a3c"/>
+                            <constraint firstItem="uRF-J7-rE8" firstAttribute="top" secondItem="K7c-4i-fP4" secondAttribute="bottom" constant="32" id="tPY-FY-Rcn"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="xR9-rl-OsY" secondAttribute="trailing" constant="16" id="uFx-sA-sZj"/>
+                            <constraint firstItem="2Zo-xl-Gyv" firstAttribute="trailing" secondItem="0vb-MZ-npH" secondAttribute="trailing" constant="16" id="wim-eM-7XY"/>
+                            <constraint firstItem="FBt-rm-M3P" firstAttribute="top" secondItem="nvm-kh-zi1" secondAttribute="bottom" constant="16" id="wtc-QA-JwM"/>
+                            <constraint firstItem="0vb-MZ-npH" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="xCH-Nh-E3V"/>
+                            <constraint firstItem="AcI-wF-oy4" firstAttribute="leading" secondItem="2Zo-xl-Gyv" secondAttribute="leading" constant="16" id="z5V-pz-QTT"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Sign Up" id="t47-iL-OUD"/>
+                    <connections>
+                        <outlet property="emailTextField" destination="VX0-id-G8S" id="8FG-6A-0Dk"/>
+                        <outlet property="handleTextField" destination="nvm-kh-zi1" id="QgT-Bn-wAd"/>
+                        <outlet property="passwordTextField" destination="I4Y-3U-E4j" id="vGX-wE-95Q"/>
+                        <outlet property="usernameTextField" destination="FBt-rm-M3P" id="ZLN-Rk-eog"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uen-hT-oPZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1774.8091603053435" y="-18.30985915492958"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="7ce-lZ-Amj">
+            <objects>
+                <viewController storyboardIdentifier="AddDetailsViewController" id="cBl-Tk-ygl" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="uIa-uC-KoU">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="QCa-h2-RVk"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Pao-Vx-kzD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2459" y="-4"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="EvC-3J-wB9">
+            <objects>
+                <navigationController id="4jz-6z-Uf0" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="" image="plus.app.fill" catalog="system" id="fKO-QE-XAn">
+                        <color key="badgeColor" systemColor="labelColor"/>
+                    </tabBarItem>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="zFX-ZO-nus">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="R1k-zi-WWl" kind="relationship" relationship="rootViewController" id="82X-dt-Yqu"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ms7-gV-AxJ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1314" y="1437"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="Ujt-OQ-dLS">
+            <objects>
+                <navigationController id="gZF-Cq-xdb" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" image="magnifyingglass" catalog="system" id="0Og-Mo-MBv">
+                        <color key="badgeColor" systemColor="labelColor"/>
+                    </tabBarItem>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gJh-mY-Gld">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="PXx-Oc-eOY" kind="relationship" relationship="rootViewController" id="yO4-ot-MeW"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Q2A-bW-OsN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="457" y="1438"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="ibH-fe-h7O">
+            <objects>
+                <tabBarController storyboardIdentifier="TabBarController" id="mFQ-7U-xNo" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="QKv-ZP-QaF"/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" translucent="NO" id="lQt-YC-mhZ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="barTintColor" systemColor="secondarySystemBackgroundColor"/>
+                        <color key="selectedImageTintColor" systemColor="secondaryLabelColor"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="HUG-1y-wJl" kind="relationship" relationship="viewControllers" id="laq-sp-V0J"/>
+                        <segue destination="gZF-Cq-xdb" kind="relationship" relationship="viewControllers" id="9fZ-GW-ofO"/>
+                        <segue destination="4jz-6z-Uf0" kind="relationship" relationship="viewControllers" id="h1J-3B-miA"/>
+                        <segue destination="nbV-0U-pbD" kind="relationship" relationship="viewControllers" id="1WH-A7-7Ks"/>
+                        <segue destination="ByZ-NC-gsL" kind="relationship" relationship="viewControllers" id="tQe-Pu-5Yq"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="drd-lg-7SE" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-74" y="700"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="YOq-xF-TMx">
+            <objects>
+                <navigationController id="nbV-0U-pbD" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="" image="person.crop.circle.fill" catalog="system" id="t4Q-pZ-ReN">
+                        <color key="badgeColor" systemColor="labelColor"/>
+                    </tabBarItem>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="cAU-AD-uyN">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="S5w-Z3-Bbo" kind="relationship" relationship="rootViewController" id="fr5-oi-3x4"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="DM7-9M-dCL" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2169" y="1437"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="r8V-PW-CVM">
+            <objects>
+                <navigationController id="ByZ-NC-gsL" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="" image="clipboard.fill" catalog="system" id="sMZ-XC-K7D">
+                        <color key="badgeColor" systemColor="labelColor"/>
+                    </tabBarItem>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="AMU-R0-sas">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="5cJ-nv-JJ8" kind="relationship" relationship="rootViewController" id="bIR-rf-Kbn"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lMo-6G-et5" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2998" y="1437"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="w2S-BO-NeX">
+            <objects>
+                <navigationController id="HUG-1y-wJl" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="" image="house.fill" catalog="system" selectedImage="house.fill" id="DgE-MO-pDx">
+                        <color key="badgeColor" systemColor="labelColor"/>
+                    </tabBarItem>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="G1Q-IH-LKP">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="l3S-G6-d6V" kind="relationship" relationship="rootViewController" id="ssc-ZQ-39a"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ZD5-B4-x6O" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-335" y="1438"/>
+        </scene>
+        <!--Notifications View Controller-->
+        <scene sceneID="TLB-xt-jr7">
+            <objects>
+                <viewController id="bQT-nM-Iwn" customClass="NotificationsViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="tx6-WU-gXo">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="WlE-CG-pdP"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="9CO-dh-OeV" customClass="NotificationViewController"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9E2-3x-n4Q" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1941" y="1496"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="HYf-Ia-go4">
+            <objects>
+                <viewController id="l3S-G6-d6V" customClass="HomeViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="KTA-v7-Ota">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="leS-rD-4gI"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Home" id="gXx-WI-nXs">
+                        <barButtonItem key="leftBarButtonItem" title="Notifications" image="heart.fill" catalog="system" style="plain" id="kaZ-hT-tnH">
+                            <color key="tintColor" systemColor="labelColor"/>
+                            <connections>
+                                <segue destination="bQT-nM-Iwn" kind="show" id="vo3-Uv-eE7"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="Chat" image="paperplane.fill" catalog="system" style="plain" id="4eN-1H-GY7">
+                            <color key="tintColor" systemColor="labelColor"/>
+                            <connections>
+                                <action selector="clickedChatButton:" destination="l3S-G6-d6V" id="3FM-bS-WfC"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yr3-B5-bxS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2018" y="2177"/>
+        </scene>
+        <!--Search-->
+        <scene sceneID="AbZ-0S-Y3R">
+            <objects>
+                <viewController id="PXx-Oc-eOY" customClass="SearchViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="dix-R5-Lg8">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="fsD-Wc-vYT"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Search" id="Mqa-dY-2Ah"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="z4s-c8-mn0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-416" y="2886"/>
+        </scene>
+        <!--Profile-->
+        <scene sceneID="3tM-iJ-oxK">
+            <objects>
+                <viewController id="S5w-Z3-Bbo" customClass="UserProfileViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="WpC-Zo-q5W">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="hqR-JW-P84"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Profile" id="NmA-IJ-kqI">
+                        <barButtonItem key="rightBarButtonItem" image="gearshape.fill" catalog="system" style="plain" id="PQ7-LR-McC">
+                            <color key="tintColor" systemColor="labelColor"/>
+                            <connections>
+                                <segue destination="3v4-f6-pnf" kind="show" id="pcs-AZ-Exm"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="QRH-3N-XXu" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1169" y="4163"/>
+        </scene>
+        <!--Post-->
+        <scene sceneID="CTQ-eK-HKv">
+            <objects>
+                <tableViewController id="R1k-zi-WWl" customClass="PostTableViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="onDrag" dataMode="prototypes" style="plain" separatorStyle="none" sectionIndexMinimumDisplayRowCount="1" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" estimatedSectionHeaderHeight="-1" sectionFooterHeight="28" estimatedSectionFooterHeight="-1" id="5hg-ai-hc9">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Listing" textLabel="XbD-3A-vch" detailTextLabel="bUY-XZ-y1O" imageView="QaA-AP-A0y" style="IBUITableViewCellStyleSubtitle" id="poB-QP-uej">
+                                <rect key="frame" x="0.0" y="50" width="393" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="poB-QP-uej" id="MJP-Ot-Pyh">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="44"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Listing" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="XbD-3A-vch">
+                                            <rect key="frame" x="59" y="6.0000000000000009" width="41.333333333333336" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Invite other athletes to practice or join your team." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="bUY-XZ-y1O">
+                                            <rect key="frame" x="59" y="22.333333333333336" width="279" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" image="list.triangle" catalog="system" id="QaA-AP-A0y">
+                                            <rect key="frame" x="21.5" y="14.333333333333336" width="21" height="15"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </imageView>
+                                    </subviews>
+                                </tableViewCellContentView>
+                                <color key="tintColor" systemColor="labelColor"/>
+                            </tableViewCell>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Schedule" textLabel="Dva-1s-IM8" detailTextLabel="jiJ-2K-k0V" imageView="ZeN-qI-bcO" style="IBUITableViewCellStyleSubtitle" id="xIM-dB-ppq">
+                                <rect key="frame" x="0.0" y="94" width="393" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="xIM-dB-ppq" id="HH3-Y9-nTq">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="44"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Schedule" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="Dva-1s-IM8">
+                                            <rect key="frame" x="59" y="6.0000000000000009" width="56.333333333333336" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Schedule training or a match for your team." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="jiJ-2K-k0V">
+                                            <rect key="frame" x="59" y="22.333333333333336" width="245" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" image="pencil.and.list.clipboard" catalog="system" id="ZeN-qI-bcO">
+                                            <rect key="frame" x="22" y="10.333333333333334" width="20" height="22.333333333333332"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </imageView>
+                                    </subviews>
+                                </tableViewCellContentView>
+                                <color key="tintColor" systemColor="labelColor"/>
+                            </tableViewCell>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Hit" textLabel="9Is-jp-ppH" detailTextLabel="unT-uG-NHI" imageView="fpp-MJ-1LA" style="IBUITableViewCellStyleSubtitle" id="YDF-i6-zxl">
+                                <rect key="frame" x="0.0" y="138" width="393" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="YDF-i6-zxl" id="8Vl-AW-mKX">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="44"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Hit" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="9Is-jp-ppH">
+                                            <rect key="frame" x="59" y="6.0000000000000009" width="18" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Had a casual session with some friends? Post It!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="unT-uG-NHI">
+                                            <rect key="frame" x="59" y="22.333333333333336" width="272" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" image="tennis.racket" catalog="system" id="fpp-MJ-1LA">
+                                            <rect key="frame" x="21.166666666666664" y="11.666666666666666" width="21.666666666666668" height="20.666666666666668"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </imageView>
+                                    </subviews>
+                                </tableViewCellContentView>
+                                <color key="tintColor" systemColor="labelColor"/>
+                            </tableViewCell>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Match" textLabel="0mQ-RN-bdi" detailTextLabel="sHX-c9-pLO" imageView="PFh-wc-pU0" style="IBUITableViewCellStyleSubtitle" id="rjm-Gv-uj9">
+                                <rect key="frame" x="0.0" y="182" width="393" height="44"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="rjm-Gv-uj9" id="b14-ac-wpt">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="44"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Match" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="0mQ-RN-bdi">
+                                            <rect key="frame" x="59.000000000000014" y="6.0000000000000009" width="37.666666666666664" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Played a match? Let people know the result!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="sHX-c9-pLO">
+                                            <rect key="frame" x="59" y="22.333333333333336" width="249" height="14.333333333333334"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="0.0"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <imageView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" image="trophy" catalog="system" id="PFh-wc-pU0">
+                                            <rect key="frame" x="21.833333333333336" y="11.666666666666666" width="20.333333333333332" height="20.333333333333332"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </imageView>
+                                    </subviews>
+                                </tableViewCellContentView>
+                                <color key="tintColor" systemColor="labelColor"/>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="R1k-zi-WWl" id="Fy0-d3-DZj"/>
+                            <outlet property="delegate" destination="R1k-zi-WWl" id="8SB-zG-25r"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Post" id="3Db-sd-uF7"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tsx-ig-SYi" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="456" y="3528"/>
+        </scene>
+        <!--Settings-->
+        <scene sceneID="4Uo-Sf-AFv">
+            <objects>
+                <tableViewController id="3v4-f6-pnf" customClass="UserSettingsTableViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="Zng-Vp-mm8">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Edit Profile" id="E9I-RP-KhW">
+                                <rect key="frame" x="0.0" y="50" width="393" height="51.666667938232422"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="E9I-RP-KhW" id="sjA-qB-evS">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="51.666667938232422"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Log Out" id="dMe-Xe-KKE">
+                                <rect key="frame" x="0.0" y="101.66666793823242" width="393" height="51.666667938232422"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="dMe-Xe-KKE" id="A78-NQ-dCT">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="51.666667938232422"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="3v4-f6-pnf" id="4yk-db-Qtf"/>
+                            <outlet property="delegate" destination="3v4-f6-pnf" id="PAR-ng-nXJ"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Settings" id="rRs-gE-HsR"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="XXt-Pa-T57" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2169" y="4163"/>
+        </scene>
+        <!--Manage Clubs-->
+        <scene sceneID="7C5-cG-tzM">
+            <objects>
+                <tableViewController title="Manage Clubs" id="5cJ-nv-JJ8" customClass="ManageClubTableViewController" customModule="SportsNet" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="QVX-Ih-lrA">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="735"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" id="CVU-Ur-MLd">
+                                <rect key="frame" x="0.0" y="50" width="393" height="51.666667938232422"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="CVU-Ur-MLd" id="z1l-mL-SZ2">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="51.666667938232422"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="5cJ-nv-JJ8" id="FJJ-If-48A"/>
+                            <outlet property="delegate" destination="5cJ-nv-JJ8" id="Ukr-c8-g7A"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="My Clubs" id="R5c-Yy-xmt"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vKJ-gB-A4V" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2998" y="2146"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="basketball.fill" catalog="system" width="128" height="123"/>
+        <image name="clipboard.fill" catalog="system" width="98" height="128"/>
+        <image name="gearshape.fill" catalog="system" width="128" height="123"/>
+        <image name="heart.fill" catalog="system" width="128" height="107"/>
+        <image name="house.fill" catalog="system" width="128" height="104"/>
+        <image name="list.triangle" catalog="system" width="128" height="91"/>
+        <image name="magnifyingglass" catalog="system" width="128" height="117"/>
+        <image name="paperplane.fill" catalog="system" width="128" height="119"/>
+        <image name="pencil.and.list.clipboard" catalog="system" width="114" height="128"/>
+        <image name="person.crop.circle.fill" catalog="system" width="128" height="123"/>
+        <image name="plus.app.fill" catalog="system" width="128" height="114"/>
+        <image name="soccerball" catalog="system" width="128" height="123"/>
+        <image name="tennis.racket" catalog="system" width="128" height="122"/>
+        <image name="tennisball.fill" catalog="system" width="128" height="123"/>
+        <image name="trophy" catalog="system" width="128" height="128"/>
+        <image name="volleyball.fill" catalog="system" width="128" height="123"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
